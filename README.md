@@ -14,6 +14,9 @@
 | `handbook_ep1.md` | 制作指导手册：角色/场景 bible、8 镜分镜、锁定词、负面词、可拍性自检与废片标签 |
 | `muse_handover_ep1_v02.md` | 交给 Muse 的交接指令包：自包含逐镜 Prompt、DS/Gemini API 验收模板、跨镜接续规则 |
 | `prompts/prompts_ep1_8shots.md` | 8 段视频生成 Prompt 母版（含身份锁定词与负面词原文） |
+| `refs/ref_achen.png` | 阿尘（主角小柴犬）定妆母版，镜 2/3/4/5/6/7 身份参考 |
+| `refs/ref_chiyan.png` | 赤焰（反派红狐）定妆母版，镜 2/8 身份参考 |
+| `refs/ref_molao.png` | 墨老（玄龟师父）定妆母版，本集不出场，第二集备用 |
 | `clips/clip_SEG01.mp4` | 已完成片段 SEG01 镜 1 冷开场（720×1280，9:16，5.06 秒） |
 | `clips/record_SEG01.md` | SEG01 生成记录与实际参数 |
 
